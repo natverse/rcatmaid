@@ -1,5 +1,4 @@
 <!-- badges: start -->
-[![Travis-CI Build Status](https://travis-ci.org/natverse/rcatmaid.svg?branch=master)](https://travis-ci.org/natverse/rcatmaid)
 [![Release Version](https://img.shields.io/github/release/natverse/rcatmaid.svg)](https://github.com/natverse/rcatmaid/releases/latest) 
 [![DOI](https://zenodo.org/badge/25650381.svg)](https://zenodo.org/badge/latestdoi/25650381)
 [![natverse](https://img.shields.io/badge/natverse-Part%20of%20the%20natverse-a241b6)](https://natverse.github.io)
